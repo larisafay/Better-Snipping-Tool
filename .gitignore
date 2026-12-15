@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Machine-specific shortcuts & user project files
+*.lnk
+*.bstproject
+
+# OS / Editor
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
